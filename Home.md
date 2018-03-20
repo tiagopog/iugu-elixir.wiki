@@ -1,3 +1,3 @@
 ## Table of Contents
 
-- [Endpoint Coverage]()
+- [Endpoint Coverage](https://github.com/b2beauty/iugu-elixir/wiki/Endpoint-Coverage)
