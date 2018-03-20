@@ -1,0 +1,90 @@
+- [ ] Accounts
+  - [ ] Financial Statement
+  - [ ] Invoice Statement
+- [ ] API Tokens
+  - [ ] Renew Access Token
+  - [x] Create API Token
+  - [ ] Remove API Token
+  - [ ] List API Tokens
+- [ ] Chargebacks
+  - [ ] Contest Chargeback
+  - [ ] Accept Chargeback
+  - [ ] Show Chargeback
+  - [ ] List Chargebacks
+- [ ] Customers
+  - [x] Create Customer
+  - [ ] Update Customer
+  - [ ] Remove Customer
+  - [x] Show Customer
+  - [x] List Customers
+- [ ] Emails
+  - [ ] List Available Email Identifiers
+  - [ ] Show Default Layout
+  - [ ] Preview Email
+  - [ ] Send Test Email
+  - [ ] Create Email
+  - [ ] Update Email
+  - [ ] Remove Email
+  - [ ] Show Email
+  - [ ] List Emails
+- [ ] Financial Transaction Requests
+  - [ ] List Receivables
+  - [ ] Simulate Anticipation of Receivables
+  - [ ] Anticipate Receivables
+- [ ] Invoices
+  - [x] Create Invoice
+  - [ ] Capture Invoice
+  - [ ] Refund Invoice
+  - [ ] Cancel Invoice
+  - [ ] Update Invoice
+  - [ ] Remove Invoice
+  - [x] Show Invoice
+  - [x] List Invoices
+- [ ] Marketplaces
+  - [ ] Create Account
+  - [ ] Send Account Verification
+  - [ ] Account Information
+  - [ ] Account Configuration
+  - [ ] Add Bank Verification
+  - [ ] Show Bank Verification
+  - [ ] Request Withdraw
+  - [ ] List Accounts
+- [ ] Payment Methods
+  - [ ] Create Payment Method
+  - [ ] Update Payment Method
+  - [ ] Remove Payment Method
+  - [ ] Show Payment Method
+  - [ ] List Payment Methods
+- [ ] Plans
+  - [ ] Create Plan
+  - [ ] Update Plan
+  - [ ] Remove Plan
+  - [ ] Show Plan
+  - [ ] Search Plan by Identifier
+  - [ ] List Plans
+- [ ] Subscriptions
+  - [x] Create Subscription
+  - [ ] Activate Subscription
+  - [ ] Suspend Subscription
+  - [ ] Update Subscription
+  - [ ] Simulate Subscription Plan Change
+  - [ ] Update Subscription Plan
+  - [ ] Add Credits to Subscription
+  - [ ] Remove Credits from Subscription
+  - [ ] Remove Subscription
+  - [x] Show Subscription
+  - [x] List Subscriptions
+- [ ] Transfers
+  - [ ] Transfer Value
+  - [ ] Show Transfers
+  - [ ] List Transfers
+- [ ] Web Hooks
+  - [ ] List Supported Events
+  - [ ] Create Web Hook
+  - [ ] Update Web Hook
+  - [ ] Remove Web Hook
+  - [ ] Show Web Hook
+  - [ ] List Web Hooks
+- [ ] Withdraw Requests
+  - [ ] Show Withdraw Request
+  - [ ] List Withdraw Requests
