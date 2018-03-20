@@ -1,20 +1,20 @@
-# Customers 
+## Customers 
 
-## Create
+### Create
 
 ```elixir
 %Iugu.Customer{name: "Foobar", email: "foo@bar.com"} |> Iugu.Customer.create()
 #=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
 ```
 
-## Show
+### Show
 
 ```elixir
 Iugu.Customer.show("6DB324B6859D4D46A3B8689AC745A943")
 #=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
 ```
 
-## List
+### List
 
 ```elixir
 Iugu.Customer.list()
