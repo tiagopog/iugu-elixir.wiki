@@ -1,4 +1,4 @@
-## Customers 
+# Customers 
 
 ### List
 
@@ -21,7 +21,8 @@ Iugu.Customer.show("6DB324B6859D4D46A3B8689AC745A943")
 #=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
 ```
 
-## Subscriptions
+
+# Subscriptions
 
 ### List
 
@@ -42,7 +43,7 @@ Iugu.Subscription.show("AF34BD75EED443A1A0BA85E23EB1B2F0")
 |> Iugu.Subscription.create()
 ```
 
-## Invoices
+# Invoices
 
 ### List
 
