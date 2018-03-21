@@ -1,10 +1,10 @@
 ## Customers 
 
-### Create
+### List
 
 ```elixir
-%Iugu.Customer{name: "Foobar", email: "foo@bar.com"} |> Iugu.Customer.create()
-#=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
+Iugu.Customer.list()
+#=> {:ok, [%Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}], 128}
 ```
 
 ### Show
@@ -14,9 +14,57 @@ Iugu.Customer.show("6DB324B6859D4D46A3B8689AC745A943")
 #=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
 ```
 
+### Create
+
+```elixir
+%Iugu.Customer{name: "Foobar", email: "foo@bar.com"} |> Iugu.Customer.create()
+#=> {:ok, %Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}}
+```
+
+## Subscriptions
+
 ### List
 
 ```elixir
-Iugu.Customer.list()
-#=> {:ok, [%Iugu.Customer{cc_emails: nil, city: "Campo Mourão", complement: "Cobertura", ...}], 128}
+Iugu.Subscription.list(%{limit: 10})
+```
+
+### Show
+
+```elixir
+Iugu.Subscription.show("AF34BD75EED443A1A0BA85E23EB1B2F0")
+```
+
+### Create
+
+```elixir
+%Iugu.Subscription{customer_id: "097E474852F64ED3BEDB1D35BF84E2BB", plan_identifier: "Is12"}
+|> Iugu.Subscription.create()
+```
+
+## Invoices
+
+### List
+
+```elixir
+Iugu.Invoice.list(%{limit: 10})
+```
+
+### Show
+
+```elixir
+Iugu.Invoice.show("31B41190411C4DF8BAEA3C86AB47D30F")
+```
+
+### Create
+
+```elixir
+%{
+  due_date: "2018-10-04",
+  total_cents: 1000,
+  items: [%{description: "Item Um", price_cents: 1000, quantity: 1, "price": "R$ 10,00" }],
+  email: "foobar4@beautydate.com.
+  payer: %{name: "Foobar", cpf_cnpj: "99384620220", address: %{number: "370", zip_code: "80320070"}}
+}
+|> Iugu.Invoice.create()
 ```
