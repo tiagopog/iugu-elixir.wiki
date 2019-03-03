@@ -5,18 +5,18 @@ Reference: https://dev.iugu.com/v1.0/reference
   - [ ] Invoice Statement
 - [ ] API Tokens
   - [ ] Renew Access Token
-  - [x] Create API Token
+  - [ ] Create API Token
   - [ ] Remove API Token
   - [ ] List API Tokens
-- [ ] Chargebacks
-  - [ ] Contest Chargeback
-  - [ ] Accept Chargeback
-  - [ ] Show Chargeback
-  - [ ] List Chargebacks
-- [ ] Customers
+- [x] Chargebacks
+  - [x] Contest Chargeback
+  - [x] Accept Chargeback
+  - [x] Show Chargeback
+  - [x] List Chargebacks
+- [x] Customers
   - [x] Create Customer
-  - [ ] Update Customer
-  - [ ] Remove Customer
+  - [x] Update Customer
+  - [x] Remove Customer
   - [x] Show Customer
   - [x] List Customers
 - [ ] Emails
@@ -33,13 +33,13 @@ Reference: https://dev.iugu.com/v1.0/reference
   - [ ] List Receivables
   - [ ] Simulate Anticipation of Receivables
   - [ ] Anticipate Receivables
-- [ ] Invoices
+- [x] Invoices
   - [x] Create Invoice
-  - [ ] Capture Invoice
-  - [ ] Refund Invoice
-  - [ ] Cancel Invoice
-  - [ ] Update Invoice
-  - [ ] Remove Invoice
+  - [x] Capture Invoice
+  - [x] Refund Invoice
+  - [x] Cancel Invoice
+  - [x] Update Invoice
+  - [x] Remove Invoice
   - [x] Show Invoice
   - [x] List Invoices
 - [ ] Marketplaces
@@ -51,29 +51,29 @@ Reference: https://dev.iugu.com/v1.0/reference
   - [ ] Show Bank Verification
   - [ ] Request Withdraw
   - [ ] List Accounts
-- [ ] Payment Methods
-  - [ ] Create Payment Method
-  - [ ] Update Payment Method
-  - [ ] Remove Payment Method
-  - [ ] Show Payment Method
-  - [ ] List Payment Methods
-- [ ] Plans
-  - [ ] Create Plan
-  - [ ] Update Plan
-  - [ ] Remove Plan
-  - [ ] Show Plan
-  - [ ] Search Plan by Identifier
-  - [ ] List Plans
-- [ ] Subscriptions
+- [x] Payment Methods
+  - [x] Create Payment Method
+  - [x] Update Payment Method
+  - [x] Remove Payment Method
+  - [x] Show Payment Method
+  - [x] List Payment Methods
+- [x] Plans
+  - [x] Create Plan
+  - [x] Update Plan
+  - [x] Remove Plan
+  - [x] Show Plan
+  - [x] Search Plan by Identifier
+  - [x] List Plans
+- [x] Subscriptions
   - [x] Create Subscription
-  - [ ] Activate Subscription
-  - [ ] Suspend Subscription
-  - [ ] Update Subscription
-  - [ ] Simulate Subscription Plan Change
-  - [ ] Update Subscription Plan
-  - [ ] Add Credits to Subscription
-  - [ ] Remove Credits from Subscription
-  - [ ] Remove Subscription
+  - [x] Activate Subscription
+  - [x] Suspend Subscription
+  - [x] Update Subscription
+  - [x] Simulate Subscription Plan Change
+  - [x] Update Subscription Plan
+  - [x] Add Credits to Subscription
+  - [x] Remove Credits from Subscription
+  - [x] Remove Subscription
   - [x] Show Subscription
   - [x] List Subscriptions
 - [ ] Transfers
